@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html>
-  <head><title>Teaching-Visuals Samples</title>
+  <head><title>Teaching</title>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width">
-    <meta property="og:title" content="Teaching-Visuals-Samples" />
+    <meta property="og:title" content="Teaching" />
     <meta property="og:image" content="https://ktrosenberg.github.io/images/KTRInsignia.png">
     <style>
         body {
@@ -91,51 +91,82 @@
   <body link=#0000ee vlink=#551a8b alink=#ff0000 style="font-family: sans-serif">
   <font face='optima'>
   <body>
-    <h1>Selected Teaching Samples: Animations, Visual Metaphors, and Interactive Examples</h1>
+    <h1>Teaching</h1>
     <a href="https://ktrosenberg.github.io"><img src="/drawtalking/auto_portrait.jpg" style="width: 5vw; border-radius: 10%;"/></a><a href="https://ktrosenberg.github.io"><img src=../images/KTRInsignia.png style="width: 5vw;" alt="KTR insignia - K, T, R superimposed" /></a>
     <p style="font-size: 24px;">Karl Toby Rosenberg</p><p style="font-size: 14px;">Contact: <a href="mailto:karltobyrosenberg@nyu.edu">karltobyrosenberg [-at-] nyu [-dot-] edu</a></p><p><a href="https://ktrosenberg.github.io">Home Page</a></p>
     <h2>Courses Taught at New York University</h2>
-    <p>I tend to extend the curriculum with concepts from interactive systems, creativity tools, human-computer interfaces, visuals, and game programming.<p>
+    <p>I tend to extend the curriculum of core computer science courses with concepts from interactive systems, creativity tools, human-computer interfaces, visuals, and game programming.<p>
     <ul>
       <li> Introduction to Computer Programming (Beginner and Intermediate)
       <li> Data Structures
+      <li> (New Original Course) Designing Creative User Interfaces and Games</li>
     </ul>
-    <h2>Original Course Spring 2027: <a href="../creativecourse">Designing Creative User Interfaces and Games</a></h2>
+    <h2>Original Course Spring 2027: <a href="https://courant.nyu.edu/~ktr254/creativecourse/">Designing Creative User Interfaces and Games</a></h2>
     <p>This projects course gives students the chance to design their own 2D game or game-like interactive system (e.g. sketching tools). A focus will be on working through a creative prototyping process while developing skills in more advanced programming. Ideation and prototyping techniques from human-computer-interaction will inform the design process. Students will leave with a working interactive prototype and a journal recording their entire creative design process. Students across disciplines are invited to join!</p>
 
-    <h1>Interactive-Flood-Fill (interactive computer graphics)</h1>
-      <video style="max-width: 40%" autoplay loop muted playsinline><source src="./assets/flood-filll.mp4" type="video/mp4"/></video>
+    <h2>Reinventing the Introductory Course (fall 2016)</h2>
+    <p>I wish for future courses to focus more on encouraging more in-class social interaction and learning concepts through drawing, design, and play (especially as someone who appreciates creative applications). I want students to get to use their imagination. This semester (starting fall 2026), I revamped many of the in-class activities to be collaborative, and in-particular, paper-based, drawing-based, and storytelling-based, instead of just computer/typing-based. I'm thankful to have had suppor on this from my collaborator <a href="https://www.itscass.net">Cass Scheirer (Ph.D. student from NYU Educational Communication and Technology)</a>.</p>
+    
+    <p>The in-class activities involved several ideas.<br>For example, a variant of a classic CS activity for teaching how specific you need to be to direct a computer with an algorithm (usually related to describing the steps to make a sandwich). In my version students formed groups, drew simple scenes on paper, and directed each other with instructions to try and recreate the drawing. The goal here was to illustrate to students just how precise instructions need to be to get a computer (or in this case, another person) to follow an algorithm.</p>
+    <p>This drawing was originally a tree, and the student who drew it described it in terms of where to draw lines, circles, and rectangles, without saying what the object was. Each other student interpreted it a bit differently.<p>
+
+
+    <img src="./assets/exercises-fall-2026/tree-1.jpeg" style="max-width: 15%"/>
+    <img src="./assets/exercises-fall-2026/tree-2.jpeg" style="max-width: 15%"/>
+    <img src="./assets/exercises-fall-2026/tree-3.jpeg" style="max-width: 15%"/>
+    <img src="./assets/exercises-fall-2026/tree-4.jpeg" style="max-width: 15%"/>
+    
+    <p>Another activity introduced conditional statements visually by having students group-up and come up with a branching-narrative story together (and I could tell students had fun being imaginative)</p>
+
+    (2 of several examples):
+    <img src="./assets/exercises-fall-2026/branching-story-1.jpeg" style="max-width: 30%"/>
+    <img src="./assets/exercises-fall-2026/branching-story-2.jpeg" style="max-width: 30%"/>
+
+    <p>Towards the end of the course, I had students play with scaffolding for a top-down 2D game as an open-ended coding exploration, in which they're given suggestions for features to add, and a few (intentional) bugs to discover and fix. (I really think we should try and encourage students early-on to play with unknown code, and I like the idea of giving them a visual artifact they can play with.) The following shows the dog being moved around with the arrow keys. All the tiles are procedurally-drawn with animated hand-drawn images placed throughout, like the dancing sunflowers and the teleporters between "rooms." When the dog presses the switch in the second room, a bridge appears so the dog can cross. Here, I wanted students to experiment with adding their own rooms and explore the cause/effect triggers of entities like the switch.</p>
+
+    <video style="max-width: 40%" autoplay loop muted playsinline>
+    <source src="./assets/dog-map-bridge.mp4" type="video/mp4">
+    </video>
+
+     <p>I was impressed that one student decided on their own to draw a version of the dog character covered in mud, and added a kind of mud terrain so the sprite would switch from clean to muddy after stepping in mud, and then back to clean when stepping into water. Creative!</p>
+
+     <p>Moving towards the collaborative, paper-based, and increasingly visual style for this class was rather new, so in developing this further, I'd plan to find more ways to build through lines between the activities so students can work through a story all throughout the semester. They could also sooner build their own game or interactive narrative in code. This whole area of visual and social-interaction-based learning environments for computer science education is fascinating and one of the inspirations for my research, for sure. Maybe tangentially, I'm wondering how we can integrate technology more unobtrusively into learning environments so we can move more and more away from screens in favor of scenarios in which we can focus on learning by interacting with each other.</p>
+
+     <h1>Selected Teaching Samples: Animations, Visual Metaphors, and Interactive Examples</h1>
+
+    <h2>Interactive-Flood-Fill (interactive computer graphics)</h2>
+      <video style="max-width: 50%" autoplay loop muted playsinline><source src="./assets/flood-filll.mp4" type="video/mp4"/></video>
     <p>I tend to motivate concepts by building interactive, playable visual artifacts. This is a flood-fill algorithm visualization that works with an actual animation system that can be paused, fast-forwarded, and reset by live-coding as the program is running. In this case, I can change the starting position of the grid.</p>
-    <h1>Course-Long Project Example - Sketching Application (Interactive Artifact)</h1>
+    <h2>Course-Long Project Example - Sketching Application (Interactive Artifact)</h2>
     <video style="max-width: 40%" autoplay loop muted playsinline><source src="./assets/simple-sketch-application-ds.mp4" type="video/mp4"/></video>
     <p>I want students to have the experience of learning through making and designing something to have something motivating and "tangible". For example, they build this simple infinite canvas sketching user interface in my version of Data structures, starting with an empty interface they develop throughout the semester as they add more data structures. e.g. Dynamic Arrays for curves, stacks for history/undo-redo, game-programming concepts such as entity component ID systems for objects, 2D camera panning and entity selection.
-    <h1>Piet Mondrian-Inspired Conditional Statements (interactive computer graphics)</h1>
+    <h2>Piet Mondrian-Inspired Conditional Statements (interactive computer graphics)</h2>
     <video style="max-width: 40%" autoplay loop muted playsinline><source src="./assets/fake-Mondrian-for-conditional-branching.mp4" type="video/mp4"/></video>
     <p>I took inspiration from Piet Mondrian's paintings to create an exercise in which students must create conditional structures around the dimensions of rectangles, and check whether the mouse cursor overlaps specific ranges to decide whether to fill a rectangle black. I can also use a version of this example to illustrate recursion.</p>
-    <h1>Thinking by Drawing (Anonymized Student Design Assignment Work)</h1>
+    <h2>Thinking by Drawing (Anonymized Student Design Assignment Work)</h2>
     <img src="./assets/student-time-travel-question/Student-TimeTravel-question-1.png" style="max-width: 30%"/>
     <img src="./assets/student-time-travel-question/Student-TimeTravel-question-2.png" style="max-width: 30%"/>
     <img src="./assets/student-time-travel-question/Student-TimeTravel-question-3.png" style="max-width: 30%"/>
     <p>I believe it's valuable to introduce the idea of drawing and designing ideas first before coding, in preparation for interaction with team-mates. This is an anonymized example collected with a student's permission showing the process of solving a recursive algorithm for exploring a maze featuring time-travel between different versions of the maze in search of a machine to destroy in the past.<p>
-    <h1>Zooming Recursive Count-down (hand-drawn animation)</h1>
+    <h2>Zooming Recursive Count-down (hand-drawn animation)</h2>
     <img src="./assets/recursion_countdown.gif" style="max-width: 40%"/>
     <p>This visualization for a recursive count-down zoom is something I intend to narrate over in steps to show how as we go deeper into the recursive algorithm, the substructure looks identical as before, but with different data every step as the problem is brokendown. The stop sign is a metaphor for representing the base case as a literal stopping point. I like creating these more playful examples to provide something more memorable and spatial when exploring concepts for the first time before going into specific algorithms or code.</p>
-    <h1>Code as Flow+Data Walk (hand-drawn animation)</h1>
+    <h2>Code as Flow+Data Walk (hand-drawn animation)</h2>
     <img src="./assets/Program-as-flow-and-state-walk.gif" style="max-width: 40%"/>
     <p>I like to explain code as a walk along a path, with parallel visualizations for the flow/journey and the corresponding data behind the scenes</p>
-    <h1>Conditional Branches as Branching Train Tracks (hand-drawn animation)</h1>
+    <h2>Conditional Branches as Branching Train Tracks (hand-drawn animation)</h2>
     <img src="./assets/conditional-branches-as-train-tracks.gif" style="max-width: 40%"/>
     <p>We can think of conditional branches as routes along a branching railroad track<p>
-    <h1>Quest to Defeat the Dragon (hand-drawn)</h1>
+    <h2>Quest to Defeat the Dragon (hand-drawn)</h2>
     <img src="./assets/dragon-quest.png" style="max-width: 40%"/>
     <p>Students need to interpret this drawing to create a conditional structure that checks random variables to decide whether the hero can make it through the quest to defeat the dragon or not. I like giving examples that require taking a visual scenario and figuring-out how to express it in code.<p>
-    <h1>Error-handling as Trampolines to Safety (hand-drawn animation)</h1>
+    <h2>Error-handling as Trampolines to Safety (hand-drawn animation)</h2>
     <img src="./assets/error-handling-as-trampoline.gif" style="max-width: 40%"/>
     <p>We can think of error-handling as creating a trampoline beneath a perilous code path, to give the program flow towards a safe way out</p>
-    <h1>Functions and Cakes (hand-drawn animation)</h1>
+    <h2>Functions and Cakes (hand-drawn animation)</h2>
     <img src="./assets/function-as-baking-a-cake.gif" style="max-width: 40%"/>
     <p>Functions are like configurable ovens that let you bake cakes.</p>
-    <h1>Illustrating 2D Coordinate Grid Iteration (hand-drawn animation)</h1>
+    <h2>Illustrating 2D Coordinate Grid Iteration (hand-drawn animation)</h2>
     <img src="./assets/2d-grid-iteration.gif" style="max-width: 40%"/>
     <p>Walking through how to iterate over a 2D grid</p>
   </body>
