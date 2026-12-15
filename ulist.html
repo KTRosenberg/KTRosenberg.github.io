@@ -150,12 +150,27 @@ li {
       <li style="font-size:32px"><a href="https://www.linkedin.com/in/ktrosenberg/">LinkedIn</a></li>
       <li style="font-size:32px"><a href="https://bsky.app/profile/karltrosenberg.bsky.social">BlueSky</a></li>
     </ul>
-    <hr style="opacity: 0.4;"> 
-    <div>
+    <hr style="opacity: 0.4;">
+
     <h2>ACM UIST '24 Publication & Ph.D. Thesis Project:</h2>
     <h2>Page Link: <a href="./drawtalking">"DrawTalking: Building Interactive Worlds by Sketching and Speaking"</a></h2>
-    <h4>Short Preview:</h4><p><div class="container"><iframe max-width="960" src="https://www.youtube.com/embed/Kgt48theqi0?si=5xgqBj-dhVgAcLIt" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div></p>
-    </div>
+    <h4>Short Preview (Click to unmute.mute):</h4><p>
+      <!-- <div class="container"><iframe width="560" height="315" src="https://www.youtube.com/embed/Kgt48theqi0?si=6_GBhKWgXKZROGhh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div> -->
+    <video id="drawtalking-preview" style="max-width: 45%" autoplay loop muted playsinline><source src="./assets/DrawTalking-preview.mp4" type="video/mp4"/></video>
+    <script>
+      const video = document.getElementById('drawtalking-preview');
+
+      video.addEventListener('click', () => {
+        video.muted = !video.muted;
+      });
+    </script>
+    
+
+    <h2>ACM CHI '19 - LBW Paper Link: <a href="https://dl.acm.org/doi/10.1145/3290607.3312761">Exploring Configuration of Mixed Reality Spaces for Communication</a><h2>
+    <video style="max-width: 30%" autoplay loop muted playsinline><source src="./future/assets/ctvr.mp4" type="video/mp4"/></video>
+
+    <h2>SPLASH LIVE Workshop on Live Programming '18 - Paper Link: <a href="https://arxiv.org/abs/1809.07166">Chalktalk : A Visualization and Communication Language -- As a Tool in the Domain of Computer Science Education</a><h2>
+    <video style="max-width: 30%" autoplay loop muted playsinline><source src="./assets/chaltalk-tree-plus-stack.mp4" type="video/mp4"/></video>
 
     <h3 id="music-toggle" class="header-button">< Music</h3>
     <div id="music-section" style="display: block;">
