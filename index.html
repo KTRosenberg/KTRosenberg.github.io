@@ -155,7 +155,15 @@ li {
     <h2>Page Link: <a href="./drawtalking">"DrawTalking: Building Interactive Worlds by Sketching and Speaking"</a></h2>
     <h4>Short Preview (Click to unmute/mute):</h4><p>
       <!-- <div class="container"><iframe width="560" height="315" src="https://www.youtube.com/embed/Kgt48theqi0?si=6_GBhKWgXKZROGhh" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div> -->
-    <video id="drawtalking-preview" style="max-width: 45%" autoplay loop muted playsinline><source src="./assets/DrawTalking-preview.mp4" type="video/mp4"/></video>
+    <video id="drawtalking-preview" style="max-width: 45%" autoplay loop muted playsinline><source src="./assets/DrawTalking-preview.mp4" type="video/mp4"/>
+    <track 
+      src="./assets/DrawTalking-preview_captions.vtt"
+      kind="captions" 
+      srclang="en" 
+      label="English" 
+      default 
+    />
+    </video>
     <script>
       const video = document.getElementById('drawtalking-preview');
 
